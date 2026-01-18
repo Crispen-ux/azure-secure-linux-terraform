@@ -62,9 +62,8 @@ The Ubuntu VM deployed is:
 
 ## 🚀 Deployment Steps
 
-### 1. Login to Azure
-```bash
-az login
+
+1. az login
 
 2. Set your subscription
 az account set --subscription "<SUBSCRIPTION_ID>"
