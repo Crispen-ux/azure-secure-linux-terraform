@@ -29,38 +29,6 @@ The Terraform code creates:
 ---
 
 ## 🧩 Architecture
-
-# Azure Secure Ubuntu Linux (Terraform)
-
-This repository deploys a secure Ubuntu Linux environment on Azure using Terraform.  
-It is designed to use **free-tier Azure resources only**, and follows best practices for security and modular design.
-
----
-
-## ✅ What is deployed?
-
-The Terraform code creates:
-
-- Resource Group
-- Virtual Network
-- Frontend + Backend Subnets
-- Network Security Groups
-- **Ubuntu Linux VM (free tier B1s)**
-- SSH key authentication (no passwords)
-
----
-
-## 🔒 Security Features
-
-- Uses **SSH key authentication**
-- No password authentication
-- Separate **frontend + backend subnets**
-- Network Security Groups applied
-- Uses **Ubuntu 22.04 LTS**
-
----
-
-## 🧩 Architecture
 Resource Group
 ├─ VNet (10.0.0.0/16)
 │ ├─ Subnet Frontend (10.0.1.0/24)
